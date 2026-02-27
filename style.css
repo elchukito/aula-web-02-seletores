@@ -1,0 +1,79 @@
+* {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background-image: url(https://gileduardo.com.br/ifpr/dw/img/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header {
+    height: 50px;
+    width: 100%;
+    background-color: rgb(37, 74, 184);
+    display: inline-block;
+    text-align: center;
+    padding: 15px 0 0 0 ;
+}
+
+.but-economia, .but-esporte, .but-lazer {
+    text-decoration: none;
+    color:  aliceblue;
+    margin: 0 20px;
+
+}
+
+.but-economia i,
+.but-esporte i,
+.but-lazer i {
+    display: inline-block;
+    font-size: 32px;
+    border-left: 3px solid;
+    margin: 0 2px 0 0;
+}
+
+.but-economia p,
+.but-esporte p,
+.but-lazer p {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 600;
+    border-right: 2px solid;
+    padding: 0 5px 0 0;
+}
+
+.but-economia i:hover,
+.but-esporte i:hover,
+.but-lazer i:hover {
+    color: aqua;
+}
+
+.but-economia p:hover,
+.but-esporte p:hover,
+.but-lazer p:hover {
+    color: aqua;
+}
+
+.header-foot {
+    background-color: rgb(31, 220, 220);
+    height: 6px;
+    width: 100%;
+}
+
+.div-noticias {
+    margin: 20px 0 0 30px;
+    color: rgb(1, 1, 127);
+}
+
+.div-noticias a {
+    color: rgb(1, 1, 127);
+    text-decoration: none;
+}
+
+.div-noticias a:hover {
+    color: aqua;
+}
